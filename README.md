@@ -1,7 +1,7 @@
 # RiktigRefactor.VSCode
 
 [![Build and test](https://github.com/RiktigRefactor/RiktigRefactor.VSCode/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/RiktigRefactor/RiktigRefactor.VSCode/actions/workflows/build-and-test.yml)
-![Status: early development](https://img.shields.io/badge/status-early%20development-orange)
+![Status: not planned](https://img.shields.io/badge/status-not%20planned-lightgrey)
 
 A VS Code extension exposing RiktigRefactor refactorings in the editor.
 *Riktig* means "correct" in Swedish/Norwegian.
