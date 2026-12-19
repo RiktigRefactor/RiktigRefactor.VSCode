@@ -7,8 +7,12 @@ Everything else is updated by hand.
 ## VS Code engine
 
 `engines.vscode` in `package.json` and `@types/vscode` set the minimum supported VS Code version.
-Dependabot may bump `@types/vscode`, but it must not be newer than `engines.vscode`; `vsce package` fails if it is.
+`@types/vscode` must not be newer than `engines.vscode`, because `vsce package` fails if it is, so Dependabot ignores it.
 To raise the minimum, change both together and run `./build-and-test`.
+
+## Node types and TypeScript
+
+Dependabot ignores major versions of `@types/node`, which must match the Node version in `mise.toml`, and of `typescript`, which are upgraded by hand.
 
 ## riktig-cs and riktig-cpp
 
