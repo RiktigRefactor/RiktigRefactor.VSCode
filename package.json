@@ -92,7 +92,7 @@
     "vscode-languageclient": "^9.0.1"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.12",
     "@types/vscode": "^1.90.0",
     "esbuild": "^0.25.0",
     "typescript": "^5.6.0"
