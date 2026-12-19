@@ -1,6 +1,7 @@
 # Updating dependencies
 
-Dependabot updates the npm packages (`package.json`, `package-lock.json`), the GitHub Actions, and the Node version in `mise.toml`.
+Dependabot updates the npm packages (`package.json`, `package-lock.json`) and the GitHub Actions.
+Update the Node version in `mise.toml` by hand: Dependabot does not support mise, and an unsupported ecosystem in `dependabot.yml` stops its other updates too.
 Everything else is updated by hand.
 
 ## VS Code engine

@@ -12,9 +12,3 @@ updates:
       interval: daily
     commit-message:
       prefix: ". e "
-  - package-ecosystem: mise
-    directory: /
-    schedule:
-      interval: daily
-    commit-message:
-      prefix: ". e "
