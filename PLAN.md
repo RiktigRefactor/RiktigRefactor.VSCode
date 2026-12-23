@@ -20,7 +20,7 @@ Source: [RiktigRefactor.Spec](https://github.com/RiktigRefactor/RiktigRefactor.S
 - **Code actions.** Each refactoring is a code action (lightbulb, Ctrl+.). Would-refuse refactorings appear disabled with the reason.
 - **Single undo.** Each refactoring is one `WorkspaceEdit`, undone with one Ctrl+Z.
 - **Rename.** "Riktig Rename" is a separate command. A setting lets it take over F2; the setting is off by default.
-- **Six refactorings.** Rename, Extract IIFE, Move static member, Make method static, Convert to instance method, Extract object from arguments.
+- **Six refactorings.** Rename, Extract IIFE, Move Static Member, Make Method Static, Convert to Instance Method, Extract Object from Arguments.
 - **Protocol.**
   - Results are `success` (edits, warnings, commit message) or `refused` (stable reason codes).
   - Lines and columns are 1-based and count Unicode scalar values.
