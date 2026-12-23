@@ -1,6 +1,6 @@
 # Plan: RiktigRefactor VS Code extension
 
-Source: [RiktigRefactor.Spec](https://github.com/RiktigRefactor/RiktigRefactor.Spec) (`interfaces.md`, `protocol.md`, `principles.md`, `limitations.md`, `process.md`, `test-format.md`).
+Source: [RiktigRefactor.Spec](https://github.com/RiktigRefactor/RiktigRefactor.Spec) (`library-cli-mcp-and-editor-interfaces.md`, `request-and-result-protocol.md`, `correctness-and-refusal-principles.md`, `limitations.md`, `testing-releases-and-telemetry.md`, `test-case-format.md`).
 
 ## Decisions
 
@@ -71,7 +71,7 @@ Moderate. The extension side is easy. The cost is in the servers and in distribu
 ## Phases
 
 1. **Spec gap, in the Spec repo first.**
-   - Document the LSP mapping in `interfaces.md`: command names, code action kinds, the option-schema advertisement, the `refused` to `disabled.reason` mapping, and warnings as change annotations.
+   - Document the LSP mapping in `library-cli-mcp-and-editor-interfaces.md`: command names, code action kinds, the option-schema advertisement, the `refused` to `disabled.reason` mapping, and warnings as change annotations.
    - Document server discovery: how to start each server and report its version.
    - Open an issue in each language repo for its server.
 2. **Scaffold.**
@@ -99,7 +99,7 @@ Moderate. The extension side is easy. The cost is in the servers and in distribu
    - Run smoke tests against each real server once it exists.
    - Check that applying an edit gives exactly the expected output.
 8. **Release.**
-   - Follow `process.md`: commits to `main` produce prereleases, and the AI drafts release notes for a person to approve.
+   - Follow `testing-releases-and-telemetry.md`: commits to `main` produce prereleases, and the AI drafts release notes for a person to approve.
    - Publish to the Marketplace and Open VSX.
 
 ## Open items
