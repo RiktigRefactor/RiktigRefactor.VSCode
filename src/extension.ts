@@ -13,10 +13,10 @@ import { describeRefusal, ProtocolResult, toLspEdits } from "./protocol";
 
 const refactorCommand = "riktig.refactor";
 const clients = new Map<string, LanguageClient>();
-let output: vscode.OutputChannel;
+let output: vscode.LogOutputChannel;
 
 export function activate(context: vscode.ExtensionContext): void {
-  output = vscode.window.createOutputChannel("RiktigRefactor");
+  output = vscode.window.createOutputChannel("RiktigRefactor", { log: true });
   context.subscriptions.push(
     output,
     vscode.commands.registerCommand(

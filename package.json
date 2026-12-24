@@ -11,7 +11,7 @@
     "url": "https://github.com/RiktigRefactor/RiktigRefactor.VSCode"
   },
   "engines": {
-    "vscode": "^1.90.0"
+    "vscode": "^1.91.0"
   },
   "categories": [
     "Programming Languages",
@@ -93,7 +93,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "@types/vscode": "^1.90.0",
+    "@types/vscode": "~1.91.0",
     "esbuild": "^0.28.2",
     "typescript": "^5.6.0"
   }
