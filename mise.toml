@@ -1,5 +1,5 @@
 [tools]
-node = "22"
+node = "26"
 
 [tasks.build-and-test]
 description = "Install dependencies, build, and test"
